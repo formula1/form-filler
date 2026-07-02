@@ -37,3 +37,7 @@ To make it easier for users to fill out pdf forms by extracting the inputs and a
 
 # Things that would be nice
 - Similar inputs (like name) - give a previous response as a clickable response
+- Skip an input for later
+- When converting pages
+  - Prioritize the page with the earliest missing input
+  - Run each page in the background
