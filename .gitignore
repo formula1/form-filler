@@ -2,6 +2,9 @@ node_modules
 hidden
 hidden.*
 dist
+
+# Generated test artifacts (test PDFs, screenshots, published output)
+test/output/
 temp
 tmp
 .awcache
